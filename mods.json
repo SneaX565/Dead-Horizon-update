@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "minecraft": "1.20.1",
+  "forge": "47.4.32",
+  "mods": [
+    {
+      "file": "Remnantia-1.20.1-1.04.jar",
+      "sha256": "4f1a37119842d9f26fa41cdd0d1439d19c5192137cb45084312bc70373030e58",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/Remnantia-1.20.1-1.04.jar"
+    }
+  ]
+}
