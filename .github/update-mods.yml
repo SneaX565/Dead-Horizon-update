@@ -1,1 +1,115 @@
 
+name: Dead Horizon - Update Mods
+
+on:
+  workflow_dispatch:
+  release:
+    types: [published, edited]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-mods
+  cancel-in-progress: false
+
+jobs:
+  update-mods:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Generate mods.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 <<'PY'
+          import json
+          import hashlib
+          import urllib.request
+          import os
+
+          repo = os.environ["GITHUB_REPOSITORY"]
+          tag = "mods-test"
+
+          url = f"https://api.github.com/repos/{repo}/releases/tags/{tag}"
+
+          request = urllib.request.Request(
+              url,
+              headers={
+                  "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                  "Accept": "application/vnd.github+json"
+              }
+          )
+
+          with urllib.request.urlopen(request) as response:
+              release = json.load(response)
+
+          manifest = {
+              "schema": 1,
+              "minecraft": "1.20.1",
+              "forge": "47.4.32",
+              "mods": []
+          }
+
+          for asset in release["assets"]:
+              name = asset["name"]
+
+              if not name.lower().endswith(".jar"):
+                  continue
+
+              download_url = asset["browser_download_url"]
+              digest = asset.get("digest") or ""
+
+              if digest.startswith("sha256:"):
+                  checksum = digest.split(":", 1)[1]
+              else:
+                  sha256 = hashlib.sha256()
+                  with urllib.request.urlopen(download_url) as response:
+                      while True:
+                          chunk = response.read(1024 * 1024)
+                          if not chunk:
+                              break
+                          sha256.update(chunk)
+                  checksum = sha256.hexdigest()
+
+              manifest["mods"].append({
+                  "file": name,
+                  "sha256": checksum,
+                  "url": download_url
+              })
+
+              print("Added:", name)
+
+          if not manifest["mods"]:
+              raise RuntimeError("No mods found in release")
+
+          manifest["mods"].sort(key=lambda mod: mod["file"])
+
+          os.makedirs("mods", exist_ok=True)
+
+          for path in ["mods.json", "mods/mods.json"]:
+              with open(path, "w", encoding="utf-8") as file:
+                  json.dump(manifest, file, indent=2, ensure_ascii=False)
+                  file.write("\n")
+
+          print("Total mods:", len(manifest["mods"]))
+          PY
+
+      - name: Save manifest
+        run: |
+          git config user.name "Dead Horizon Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mods.json mods/mods.json
+
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Automatically update Dead Horizon mods"
+            git push origin main
+          fi
+
