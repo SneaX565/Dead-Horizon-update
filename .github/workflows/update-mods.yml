@@ -1,5 +1,5 @@
 
-name: workflows/update-mods.yml
+name: Dead Horizon - Update Mods
 
 on:
   workflow_dispatch:
