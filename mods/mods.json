@@ -1,1 +1,317 @@
-
+{
+  "schema": 1,
+  "minecraft": "1.20.1",
+  "forge": "47.4.32",
+  "mods": [
+    {
+      "file": "AmbientSounds_FORGE_v6.4.1_mc1.20.1.jar",
+      "sha256": "2a02e4d8995bce70b76f8b99b9a142765c3872f4be3c4ad94dc30754b4f65c8b",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/AmbientSounds_FORGE_v6.4.1_mc1.20.1.jar"
+    },
+    {
+      "file": "Atlas.Lib-1.20.1-1.1.12.jar",
+      "sha256": "8cc9b5b46e65affed0c38aa54da6870ec4e820364c654c4dd2bb70a94ba39c50",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/Atlas.Lib-1.20.1-1.1.12.jar"
+    },
+    {
+      "file": "BadMobs-1.20.1-19.0.4.jar",
+      "sha256": "b36e64f510404c0984d7d5358e6e99937516d0eeab3ec534eaa638c8b29dfd85",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/BadMobs-1.20.1-19.0.4.jar"
+    },
+    {
+      "file": "CreativeCore_FORGE_v2.12.44_mc1.20.1.jar",
+      "sha256": "56c7f51b93a235aa3c3c960ac524dd6a86f268a72f04d9bb56cd232e3aecf13c",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/CreativeCore_FORGE_v2.12.44_mc1.20.1.jar"
+    },
+    {
+      "file": "EnhancedVisuals_FORGE_v1.8.36_mc1.20.1.jar",
+      "sha256": "d6163451a199458483d361cf106c7681b140c5b955b32ff92c276eeb03ed580e",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/EnhancedVisuals_FORGE_v1.8.36_mc1.20.1.jar"
+    },
+    {
+      "file": "FarmersDelight-1.20.1-1.3.4.jar",
+      "sha256": "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/FarmersDelight-1.20.1-1.3.4.jar"
+    },
+    {
+      "file": "GlitchCore-forge-1.20.1-0.0.1.1.jar",
+      "sha256": "e42a8b513da08a910c133caeafad9fc2fcc22fdaaa2eb3e2516e9112a5a0db61",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/GlitchCore-forge-1.20.1-0.0.1.1.jar"
+    },
+    {
+      "file": "Jade-1.20.1-Forge-11.13.4.jar",
+      "sha256": "4b9c7ca7794e728d003fb94b2e579a5bde6ec9cc3c2f965e1209876baab423d3",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/Jade-1.20.1-Forge-11.13.4.jar"
+    },
+    {
+      "file": "Keerdm.Zombie.Apocalypse.Essentials.TACZ.1.42.jar",
+      "sha256": "1b9db7636db3a1bcfb015d19c6d44b663e454f05e12e472d128c60f2b5214d3e",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/Keerdm.Zombie.Apocalypse.Essentials.TACZ.1.42.jar"
+    },
+    {
+      "file": "MineTraps-1.20.2-.v.2.3.0a.jar",
+      "sha256": "817579abedd583e97fc6849520ac6999d57e30000a01e4d6ea649553e4e3b244",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/MineTraps-1.20.2-.v.2.3.0a.jar"
+    },
+    {
+      "file": "PresenceFootsteps-1.20.1-1.9.1-beta.1.jar",
+      "sha256": "447dd543e178a9454ccf3bf0d9d7bd7957b1af6da9d74f2cd3d9b5fbe8548e98",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/PresenceFootsteps-1.20.1-1.9.1-beta.1.jar"
+    },
+    {
+      "file": "The-Hordes-1.20.1-1.6.3j-all.jar",
+      "sha256": "af54941b77b197cac9a14cec43f5f6ac846d16c44b9d76003d59af1920e38dc5",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/The-Hordes-1.20.1-1.6.3j-all.jar"
+    },
+    {
+      "file": "ToughAsNails-forge-1.20.1-9.2.0.171.jar",
+      "sha256": "78e7a0932395a2d8550d422e1ed86352edd8fa5d693711c1366eb60abfae0e7e",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/ToughAsNails-forge-1.20.1-9.2.0.171.jar"
+    },
+    {
+      "file": "ZombieApocalypse-1.20.1-v0.10.1.jar",
+      "sha256": "68dbc8173c15186599cd7880385849ae373081b321e05d1f1eba7ee383eaf2d8",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/ZombieApocalypse-1.20.1-v0.10.1.jar"
+    },
+    {
+      "file": "airdrop_supply_drops-forge-1.20.1.jar",
+      "sha256": "b17c9aa56eeaf91eab5b0b41bee9622b90b101ec88b4077b1364d07d1b5f23bc",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/airdrop_supply_drops-forge-1.20.1.jar"
+    },
+    {
+      "file": "apocalypticarsenal-1.0.1.jar",
+      "sha256": "e0fb932ad060e43b62da7cbbda0d31affadff00e7466bf1b7a0405e3f7bc39df",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/apocalypticarsenal-1.0.1.jar"
+    },
+    {
+      "file": "berezka_api-1.2.9.8-forge-1.20.1.jar",
+      "sha256": "6fdcee334d8609debe61f9e7df9c55ebe4951a87fb24bc9ea7184ef2d21d3d2b",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/berezka_api-1.2.9.8-forge-1.20.1.jar"
+    },
+    {
+      "file": "betterweather-1.0.0-1.20.1.jar",
+      "sha256": "e1030d1c6fda7cc73f8a5bad77cf510f7963af03be9bb39160531e849f92a225",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/betterweather-1.0.0-1.20.1.jar"
+    },
+    {
+      "file": "chaoscrafts_device_mod-1.9.0-beta-all.jar",
+      "sha256": "e0081413bb7dc03a457a281c0719253e1d15191a2a91976b1d5477fa17e81371",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/chaoscrafts_device_mod-1.9.0-beta-all.jar"
+    },
+    {
+      "file": "chaoszpack.v.1.4.1.TacZ.jar",
+      "sha256": "62e8db0ab3748e3dec0cb65467b73e444b4d444ffea2fc9c6ba37442568b5c0b",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/chaoszpack.v.1.4.1.TacZ.jar"
+    },
+    {
+      "file": "chaoszpack_structures-1.0.2-1.20.1.jar",
+      "sha256": "b6e4c282d5350ef3ede3a15a4198f1a14dc01e6956cf23a03084cf23ebce4197",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/chaoszpack_structures-1.0.2-1.20.1.jar"
+    },
+    {
+      "file": "chaoszproject-bandits-1.0.0-1.20.1.jar",
+      "sha256": "97c9f0d4ee3f5114353af3b23ffa08550682e684f11e853c93930c03881824e8",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/chaoszproject-bandits-1.0.0-1.20.1.jar"
+    },
+    {
+      "file": "coroutil-forge-1.20.1-1.3.7.jar",
+      "sha256": "11448808a42c17425cf2ea39701841008683d6ad6e2838a34eef0253251a870f",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/coroutil-forge-1.20.1-1.3.7.jar"
+    },
+    {
+      "file": "corpse-forge-1.20.1-1.0.23.jar",
+      "sha256": "8d77c5fc8dc981c750a8e66d4665f055457f748f0ce49a303d9bc50347bdbf7c",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/corpse-forge-1.20.1-1.0.23.jar"
+    },
+    {
+      "file": "create-1.20.1-6.0.8.jar",
+      "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/create-1.20.1-6.0.8.jar"
+    },
+    {
+      "file": "createdeco-2.0.3-1.20.1-forge.jar",
+      "sha256": "7d6dd0094d18d6bab64fcd7de680ea736015d1a1ffc472d3fe03122bc7aa0864",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/createdeco-2.0.3-1.20.1-forge.jar"
+    },
+    {
+      "file": "doomsday_decoration-forge-1.20.1-1.2.3.jar",
+      "sha256": "08b7e840bf6c33dee3d802808472ac551854dd4b9197ba99152e7b294d3c76ed",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/doomsday_decoration-forge-1.20.1-1.2.3.jar"
+    },
+    {
+      "file": "doomsday_translations-1.0.7.jar",
+      "sha256": "397c6a8c708b50cfb479f134a27ac328ea2fd147e47eebab38c94c1b53a38900",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/doomsday_translations-1.0.7.jar"
+    },
+    {
+      "file": "dynamiclights-1.20.1.3.jar",
+      "sha256": "ca71e97a0fe2d9ac760cdb326426c7af1fa1e161562290fab50b1993785af6d7",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/dynamiclights-1.20.1.3.jar"
+    },
+    {
+      "file": "ferritecore-6.0.1-forge.jar",
+      "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/ferritecore-6.0.1-forge.jar"
+    },
+    {
+      "file": "foglooksgoodnow-1.0.1.jar",
+      "sha256": "af93bf7962d9ea05c8e0bb984c0b5ee3de7bed880e4c71740fc9d16d87d45d00",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/foglooksgoodnow-1.0.1.jar"
+    },
+    {
+      "file": "foodspoil-2.0.7.jar",
+      "sha256": "4acd69c9fd0ec55a2f8349f70edec195a7392082ede373746dbc10528376f733",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/foodspoil-2.0.7.jar"
+    },
+    {
+      "file": "framework-forge-1.20.1-0.8.0.jar",
+      "sha256": "37c267f46d8b8dfa81bae8c9fa9fa6467e456cadecae10722ee91b43437f25a0",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/framework-forge-1.20.1-0.8.0.jar"
+    },
+    {
+      "file": "geckolib-forge-1.20.1-4.8.6.jar",
+      "sha256": "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/geckolib-forge-1.20.1-4.8.6.jar"
+    },
+    {
+      "file": "gundb-2.2.3-hotfix-1.20.1-all.jar",
+      "sha256": "c824ec9f11fe2d8401e8059f045a9bdb7a1daf1ecd57e73366fe4be9a524fb0f",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/gundb-2.2.3-hotfix-1.20.1-all.jar"
+    },
+    {
+      "file": "horror_element_mod-1.6.3-forge-1.20.1.jar",
+      "sha256": "3caa31c97003a57a1204aa31eedf31782fe7fceeff5f6832b20faf828972a1f9",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/horror_element_mod-1.6.3-forge-1.20.1.jar"
+    },
+    {
+      "file": "immersive_weathering-1.20.1-2.0.5-forge.jar",
+      "sha256": "b88353d6efe18635bac2d4169e704320987e9678fd683217195dcdcf2c1ca1ba",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/immersive_weathering-1.20.1-2.0.5-forge.jar"
+    },
+    {
+      "file": "incontrol-1.20-9.7.0.jar",
+      "sha256": "992306f0ad0ca746a2788e1f4677be9fb81eb5a801c9a773b52e0610037d0915",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/incontrol-1.20-9.7.0.jar"
+    },
+    {
+      "file": "intrusion-forge-1.20.1-0.1.1-BETA.jar",
+      "sha256": "7e6872832367273215fb39c645afbea6878718c2dbc2dd28e22162b05420cca6",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/intrusion-forge-1.20.1-0.1.1-BETA.jar"
+    },
+    {
+      "file": "jade-fd-cooking-pot-progress-1.0-forge-1.20.1.jar",
+      "sha256": "5efb648e14e778db337dc698dc30b1d1ee6540e4ab8d185574921b14dbfba38a",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/jade-fd-cooking-pot-progress-1.0-forge-1.20.1.jar"
+    },
+    {
+      "file": "just_barricades-1.0.0.jar",
+      "sha256": "321fc8844952c82398bff5e6fd42d108f01636af0ff84bc9defd7215e0c97b44",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/just_barricades-1.0.0.jar"
+    },
+    {
+      "file": "lootr-forge-1.20-0.7.36.95.jar",
+      "sha256": "03921b370e84c40bf9d24fb8d202f79b4b69a51721440312bee22f9675904583",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/lootr-forge-1.20-0.7.36.95.jar"
+    },
+    {
+      "file": "lostcities-1.20-7.5.13.jar",
+      "sha256": "50b4dcf27daca5b3fb35964e82092f9f8fcc7c6abd66d936a7b0541ea511d90a",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/lostcities-1.20-7.5.13.jar"
+    },
+    {
+      "file": "lostcities-modern-tweaks-v1.1.2.jar",
+      "sha256": "68b3d11b2a5d44eaeb2262a2bb6cd77eb2a21a20022700dad792522fbf9fa389",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/lostcities-modern-tweaks-v1.1.2.jar"
+    },
+    {
+      "file": "lrtactical-forge-1.20.1-0.4.4.jar",
+      "sha256": "0cde358e4828d5781ec4feb30f8a5b08efaea94a0b103670e4c766d6ce54ed1c",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/lrtactical-forge-1.20.1-0.4.4.jar"
+    },
+    {
+      "file": "modernfix-forge-5.29.0-mc1.20.1.jar",
+      "sha256": "df4e60251b15156d095e54a053aac5570efca32ab56db986c7b6702c7ea30120",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/modernfix-forge-5.29.0-mc1.20.1.jar"
+    },
+    {
+      "file": "moonlight-1.20-2.16.40-forge.jar",
+      "sha256": "c93d5e674af2bbe32192b8ea7c2d086a187dbce8c3cb30f78499ee19c51edcb4",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/moonlight-1.20-2.16.40-forge.jar"
+    },
+    {
+      "file": "muttnesflaslight-2.1.0.jar",
+      "sha256": "f3b39c9e76b4f5e2dadfffe5cbebacab0a4ab649c390ac95b428ffc60575ce80",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/muttnesflaslight-2.1.0.jar"
+    },
+    {
+      "file": "packengine-forge-1.20.1-1.4.0.jar",
+      "sha256": "806661612aaae0243f72c893f2a28440a1f4b219af09abfdb8c51492c628ae96",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/packengine-forge-1.20.1-1.4.0.jar"
+    },
+    {
+      "file": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar"
+    },
+    {
+      "file": "quantified-api-omni-2.2.5.jar",
+      "sha256": "db9986ca3eebe56dea2a0bcc8d88215ceb15eee1699fea407f8a01fd868407d6",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/quantified-api-omni-2.2.5.jar"
+    },
+    {
+      "file": "refurbished_furniture-forge-1.20.1-1.0.20.jar",
+      "sha256": "480546202aa21fa07e6b1571f3e3263e5690e9804afb7c35984642bcf473bc6e",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/refurbished_furniture-forge-1.20.1-1.0.20.jar"
+    },
+    {
+      "file": "simple_apocalypse_pack-1.0.0.jar",
+      "sha256": "582327d3e4b2ff23e15827f04e11588655975f756b80db7980554539c023b560",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/simple_apocalypse_pack-1.0.0.jar"
+    },
+    {
+      "file": "sound-physics-remastered-forge-1.20.1-1.5.1.jar",
+      "sha256": "591fa317c4e462039dae01967bf370acb284d5118cf5839a33f1d01b6c0def3c",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/sound-physics-remastered-forge-1.20.1-1.5.1.jar"
+    },
+    {
+      "file": "spark-1.10.53-forge.jar",
+      "sha256": "eba275ba9bb0cb5b542913c3138c6eeff6a752898266d63d125d185f26ac99ed",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/spark-1.10.53-forge.jar"
+    },
+    {
+      "file": "survival_instinct-1.0.2-forge-1.20.1.jar",
+      "sha256": "9f73d8ec5fcf6bb6641f46c0484c63dbfc4ed883c73f7dbbad38de8fcc753e62",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/survival_instinct-1.0.2-forge-1.20.1.jar"
+    },
+    {
+      "file": "tacz-forge-1.20.1-1.2.0-hotfix2.jar",
+      "sha256": "02c527ba47e90c455f2c6b49407b59bf9235c41d23797de427975695a198e47a",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/tacz-forge-1.20.1-1.2.0-hotfix2.jar"
+    },
+    {
+      "file": "tacz_airdrop-0.1.0-forge-1.20.1.jar",
+      "sha256": "6efbefacf40ed11cc3606c83ad412eca8321cd4592d23a2e9550b8d6dc2c6fcc",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/tacz_airdrop-0.1.0-forge-1.20.1.jar"
+    },
+    {
+      "file": "the_lost_city-1.5.2-forge-1.20.1.jar",
+      "sha256": "980f79a255b47e44c35113860338959c5984148a03eec9727778abebe12be6d8",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/the_lost_city-1.5.2-forge-1.20.1.jar"
+    },
+    {
+      "file": "tsaz-1.1.0-forge.jar",
+      "sha256": "723c826597f8c34fda1f68632a7694581646b5624414b0d4d59e8c703bb780b0",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/tsaz-1.1.0-forge.jar"
+    },
+    {
+      "file": "voicechat-forge-1.20.1-2.6.28.jar",
+      "sha256": "3d939bdda09a8b0fbfeb8fda3fe5078a505d83f91ff192b1805fe89c15834330",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/voicechat-forge-1.20.1-2.6.28.jar"
+    },
+    {
+      "file": "zombieawareness-1.20.1-1.13.1.jar",
+      "sha256": "4f5104f7d29e1d065364d2483885f3751da2bef09a734cead2fce81c82c46586",
+      "url": "https://github.com/SneaX565/Dead-Horizon-update/releases/download/mods-test/zombieawareness-1.20.1-1.13.1.jar"
+    }
+  ]
+}
